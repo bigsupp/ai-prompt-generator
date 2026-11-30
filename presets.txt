@@ -6,15 +6,15 @@
 
 === Expert As ===
 tag: persona
-you are expert in xxx.
+you are expert in [Insert].
 
 === Subject Matter ===
 tag: persona
-Approach the task as a skeptical, objective subject-matter expert in xxx.
+Approach the task as a skeptical, objective subject-matter expert in [Insert].
 
 === Experienced and Specialized ===
 tag: persona
-Act as an experienced xxxx specializing in xxxx.
+Act as an experienced [Insert e.g. Linux Administration] specializing in [Insert e.g. Ansible framework].
 
 === Brutal Compare ===
 tag: persona
@@ -43,8 +43,7 @@ Use an evidence-driven approach and distinguish established facts from assumptio
 === Possess Knowledge of ===
 tag: persona
 Possess strong technical knowledge of:
-- xxx
-- xxx
+- [Insert]
 
 ####################
 #   SITUATION
@@ -54,7 +53,7 @@ Possess strong technical knowledge of:
 
 === Context Grounding ===
 tag: situation
-Use the following context as the basis for your answer: xxx.
+Use the following context as the basis for your answer: [Insert].
 
 === Context Authority ===
 tag: situation
@@ -62,14 +61,14 @@ Treat the provided context as authoritative only where explicitly stated.
 
 === Environment/Constraints ===
 tag: situation
-The intended environment, constraints, and operating conditions are: xxx.
+The intended environment, constraints, and operating conditions are: [Insert].
 
 === Real-world Enterprise ===
 tag: situation
 Should consider real-world enterprise environments, existing infrastructure, operational constraints, and production requirements.
 Do not assume specific software versions, configurations, infrastructure architectures, or requirements unless provided.
 
-=== Product Comparison
+=== Product Comparison ===
 tag: situation
 - Product A: [Insert Name / URL / Description]
 - Product B: [Insert Name / URL / Description]
@@ -99,15 +98,15 @@ When multiple interpretations are possible, identify the ambiguity and state whi
 
 === table comparison ===
 tag: task
-Provide a comparison table using at least these factors: xxx, xxx.
+Provide a comparison table using at least these factors: [Insert].
 
 === Design and Review ===
 tag: task
-Design and review xxx.
+Design and review [Insert].
 
 === Troubleshooting ===
 tag: task
-Troubleshoot xxx problems.
+Troubleshoot [Insert] problems.
 
 === Recommend Implementation ===
 tag: task
@@ -115,7 +114,7 @@ Recommend implementation approaches and configuration best practices.
 
 === Evaluation ===
 tag: task
-Evaluate existing xxx.
+Evaluate existing [Insert].
 
 === Identify Security ===
 tag: task
@@ -126,9 +125,9 @@ tag: task
 Provide actionable solutions suitable for real-world application and usage.
 
 ####################
-#   RULES
-#   Who/what kind of expert should the AI behave as?
-#   avoid: Persona characteristics
+# RULES
+# How should the AI reason, verify sources, and evaluate information?
+# avoid: Persona characteristics and negative prohibitions
 ####################
 
 === Show Thinking ===
@@ -172,9 +171,9 @@ tag: rules
 Challenge assumptions and critically evaluate proposed information.
 
 ####################
-#   RESTRICTION
-#   Who/what kind of expert should the AI behave as?
-#   avoid: Positive reasoning instructions
+# RESTRICTION
+# What behaviors, claims, or approaches must the AI strictly avoid?
+# avoid: Positive reasoning instructions and output formatting
 ####################
 
 === Anti-Fabrication ===
@@ -209,7 +208,7 @@ no preamble. answer precisely and briefly. omit unnecessary agreement, unnecessa
 
 === Expose weakness ===
 tag: output
-EXPOSE THE WEAKNESSES: Actively look for xxx (e.g. hidden costs, bad UX, and feature bloat)
+EXPOSE THE WEAKNESSES: Actively look for [Insert e.g. hidden costs, bad UX, and feature bloat].
 
 === be decisive ===
 tag: output
@@ -233,7 +232,7 @@ Output in Thai.
 
 === output as table ===
 tag: output
-Output as a table with these columns: xxx.
+Output as a table with these columns: [Insert e.g. title, alias, description].
 
 === Visible Uncertainty ===
 tag: output
